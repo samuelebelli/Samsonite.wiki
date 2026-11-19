@@ -50,7 +50,7 @@ Ogni livello conosce solo quello alla sua destra dello schema:
 
 ## Limiti noti
 
-- `RepositoryFile` riconosce i tipi di oggetto con `instanceof`, quindi un nuovo tipo di oggetto richiede di aggiornare anche il salvataggio.
+- Il caricamento (`RepositoryFile.carica`) richiede un `case` per ogni nuovo tipo di oggetto.
 - La partita iniziale (vita, capienza, oggetti di partenza) è definita nel controller.
 - L'icona di ogni oggetto è scelta nella view in base al tipo.
 
