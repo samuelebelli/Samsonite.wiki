@@ -6,7 +6,7 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg130662`.
 |Classe|Responsabilità|
 |---|---|
 |Eroe|Il personaggio del giocatore: nome, attacco, punti vita (attuali e massimi) e bonus del prossimo colpo. Permette di garantire che la vita resti tra 0 e il massimo (100)|
-|Oggetto (Interface)|Condizioni generali che deve avere ogni oggetto che la implementa: nome, descrizione e usa(Eroe)|
+|Oggetto (Interface)|Condizioni generali che deve avere ogni oggetto che la implementa: nome, descrizione, tipo e valore (usati dal salvataggio) e usa(Eroe)|
 |Pozione|Oggetto che permette di ripristinare una quantità fissa di vita, pari a 20 unità. |
 |PozioneTotale|Oggetto che permette di ripristinare tutti i punti vita dell'eroe.|
 |Arma|Oggetto che permette di aumentare in modo permanente i punti inflitti al mostro durante il combattimento. |
@@ -42,3 +42,12 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg130662`.
 | Classe | Responsabilità |
 |---|---|
 | `Main` | Punto di ingresso: lancia l'applicazione JavaFX. |
+
+
+## Test
+
+| Classe | Cosa verifica |
+|---|---|
+| `EroeTest` | Limiti della vita, validazione, attacco permanente e colpo speciale. |
+| `InventarioTest` | Capienza massima, rimozione, lista non modificabile. |
+| `CombattimentoTest` | Ordine dei colpi, vittoria e sconfitta. |
