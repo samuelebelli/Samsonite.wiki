@@ -22,7 +22,7 @@ EROE;Samu;100;17;10
 CAPIENZA;5
 POZIONE;Pozione piccola;20
 ARMA;Spada di ferro;5
-POZIONETOTALE;Elisir completo
+POZIONETOTALE;Elisir completo;0
 ARMAMONOUSO;Spada di diamante;30
 ```
 | Riga | Campi |
@@ -31,7 +31,7 @@ ARMAMONOUSO;Spada di diamante;30
 | `CAPIENZA` | capienza dell'inventario |
 | `POZIONE` | nome; punti vita ripristinati |
 | `ARMA` | nome; bonus di attacco |
-| `POZIONETOTALE` | nome |
+| `POZIONETOTALE` | nome; 0 |
 | `ARMAMONOUSO` | nome; danno fisso |
 
 Poiché `;` è il separatore, il nome dell'eroe non può contenerlo: il controllo è fatto alla creazione della partita.
@@ -45,6 +45,10 @@ La persistenza è isolata nel package 'persistenza' e nascosta dietro un'interfa
 
 Il controller dipende solo dall'interfaccia `RepositoryPartita`, quindi il resto del gioco non sa dove né come i dati vengono salvati.
 
+## Salvataggio indipendente dai tipi di oggetto
+
+Ogni oggetto dichiara da solo il proprio tipo e valore (`getTipo()` e `getValore()` dell'interfaccia `Oggetto`). Per questo `RepositoryFile.salva` scrive tutti gli oggetti con la stessa riga di codice, senza conoscere le classi concrete.
+
 ## Gestione degli errori
 
 - Se il file non esiste o è illeggibile, `carica()`, lancia `IOException` e la schermata iniziale trasmette un messaggio al giocatore. 
@@ -57,7 +61,7 @@ Per usare un altro supporto (database JSON, cloud....) bisognerebbe scrivere una
 
 ## Limite in evidenza 
 
-- `RepositoryFile` riconosce i tipi di oggetto con un controllo esplicito (`instanceof`): aggiungere un nuovo tipo di oggetto richiede di aggiornare anche il salvataggio.
+Il salvataggio è indipendente dai tipi di oggetto, ma il caricamento no: `RepositoryFile.carica` ha uno `switch` sui tipi, quindi un nuovo tipo richiede di aggiungere un `case`.
 
 
 
