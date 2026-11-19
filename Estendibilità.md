@@ -4,19 +4,19 @@ Il progetto è pensato per crescere. Questa sezione spiega come aggiungere nuove
 
 ## Aggiungere un nuovo tipo di oggetto
 
-Ogni oggetto implementa l'interfaccia `Oggetto` (`getNome()`, `getDescrizione()`, `usa(Eroe)`). `Inventario`, `Gioco` e `Combattimento` lavorano solo con `Oggetto`, quindi non conoscono i tipi concreti. 
+Ogni oggetto implementa l'interfaccia `Oggetto` (getNome(), getDescrizione(), getTipo(), getValore(), usa(Eroe)). `Inventario`, `Gioco` e `Combattimento` lavorano solo con `Oggetto`, quindi non conoscono i tipi concreti. 
 
 Esempi già presenti: `Pozione`, `PozioneTotale`, `Arma`, `ArmaMonouso`.
 
 Per aggiungere, ad esempio, un' `Armatura`:
 
-1. creare la classe `Armatura` nel package `model` che implementa `Oggetto`;
+1. creare la classe `Armatura` nel package `model` che implementa `Oggetto`, con il proprio `getTipo()` e `getValore()`;
 2. aggiungere l'armatura in un metodo di `Eroe`, se serve un nuovo stato;
 3. aggiungere il tipo in `RepositoryFile` (riga in `salva` e `case` in `carica`);
 4. aggiungere l'oggetto agli oggetti iniziali in `ControllerPrincipale`;
 5. facoltativo: scegliere un'icona in `FinestraPrincipale.creaCarta`.
 
-Le classi: `Inventario`, `Gioco` e `Combattimento` non vanno modificate.
+Le classi: `Inventario`, `Gioco` e `Combattimento` e `RepositoryFile.salva` non vanno modificate.
 
 ## Aggiungere un nuovo mostro
 I mostri sono descritti da `SchedaMostro` (nome, vita, attacco). Basta aggiungere una nuova scheda all'elenco passato a `Gioco` in `creaController()`: la view crea da sola la nuova carta. Il salvataggio non cambia, perchè i mostri non vengono salvati. 
@@ -45,5 +45,5 @@ Le regole stanno in `Combattimento.turno()`, separate da testo e grafica. Per in
 
 ## Limiti attuali
 
-- Il salvataggio riconosce i tipi di oggetto con `instanceof`: un nuovo tipo richiede di aggiornare `RepositoryFile`. Un'evoluzione possibile è far dichiarare a ogni oggetto il proprio tipo e valore.
+- Il caricamento (`RepositoryFile.carica`) richiede un `case` per ogni nuovo tipo di oggetto.
 - Gli oggetti e i mostri iniziali sono definiti nel codice; potrebbero essere letti da un file di configurazione.
