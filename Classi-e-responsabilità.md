@@ -41,13 +41,13 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg130662`.
 
 | Classe | Responsabilità |
 |---|---|
-| `Main` | Punto di ingresso: lancia l'applicazione JavaFX. |
+|Main | Punto di ingresso: lancia l'applicazione JavaFX. |
 
 
 ## Test
 
 | Classe | Cosa verifica |
 |---|---|
-| `EroeTest` | Limiti della vita, validazione, attacco permanente e colpo speciale. |
-| `InventarioTest` | Capienza massima, rimozione, lista non modificabile. |
-| `CombattimentoTest` | Ordine dei colpi, vittoria e sconfitta. |
+|EroeTest | Limiti della vita, validazione, attacco permanente e colpo speciale. |
+|InventarioTest | Capienza massima, rimozione, lista non modificabile. |
+|CombattimentoTest| Ordine dei colpi, vittoria e sconfitta. |
