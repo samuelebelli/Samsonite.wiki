@@ -43,6 +43,17 @@ Le regole stanno in `Combattimento.turno()`, separate da testo e grafica. Per in
 - salvataggio in formato JSON;
 - un obiettivo finale della partita.
 
+## Verso una versione web o mobile
+
+Il model non dipende dalla grafica e la view parla solo con `ControllerPrincipale`, quindi una nuova interfaccia (web o mobile) può riusare lo stesso model e lo stesso controller, cambiando solo la view.
+
+Per arrivarci servirebbero:
+- uno stato di gioco per ogni utente (oggi il controller gestisce una sola partita);
+- una nuova implementazione di `RepositoryPartita` su database;
+- un backend che renda disponibili le azioni del controller alla nuova interfaccia.
+
+Queste parti non sono implementate: il progetto è predisposto a questi scenari, non già pronto.
+
 ## Limiti attuali
 
 - Il caricamento (`RepositoryFile.carica`) richiede un `case` per ogni nuovo tipo di oggetto.
