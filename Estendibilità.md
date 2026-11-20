@@ -13,7 +13,7 @@ Per aggiungere, ad esempio, un' `Armatura`:
 1. creare la classe `Armatura` nel package `model` che implementa `Oggetto`, con il proprio `getTipo()` e `getValore()`;
 2. aggiungere l'armatura in un metodo di `Eroe`, se serve un nuovo stato;
 3. aggiungere il tipo in `RepositoryFile` (riga in `salva` e `case` in `carica`);
-4. aggiungere l'oggetto agli oggetti iniziali in `ControllerPrincipale`;
+4. aggiungere l'oggetto agli oggetti di partenza in `PartitaIniziale.crea`;
 5. facoltativo: scegliere un'icona in `FinestraPrincipale.creaCarta`.
 
 Le classi: `Inventario`, `Gioco` e `Combattimento` e `RepositoryFile.salva` non vanno modificate.
