@@ -11,10 +11,10 @@ view  -->  controller  -->  model
 
 |Package|Ruolo|
 |---|---|
-|`model`| Concetti e regole del gioco: eroe, oggetti, inventario, mostri, combattimento.|
-| `controller`| Collegamento tra la view, model e persistenza. |
-| `view`| Interfaccia grafica JavaFX e stile CSS. |
-| `persistenza`| Salvataggio e caricamento della partita. |
+|model| Concetti e regole del gioco: eroe, oggetti, inventario, mostri, combattimento.|
+| controller| Collegamento tra la view, model e persistenza. |
+| view| Interfaccia grafica JavaFX e stile CSS. |
+| persistenza| Salvataggio e caricamento della partita. |
 
 
 ## Regole delle dipendenze 
@@ -23,7 +23,8 @@ Ogni livello conosce solo quello alla sua destra dello schema:
 
 - il **model** non conosce né view, né controller e nemmeno la persistenza: contiene solo regole di gioco e può essere usato con qualsiasi interfaccia; 
 - la **view** non accede mai direttamente a `Eroe` o `Inventario` : chiede tutto al controller, che restituisce testi e valori già pronti (per esempio `getTestoVita()` o `getFrazioneVita()`);
-- il **controller** conosce il model e dipende dalla persistenza solo tramite l'interfaccia `RepositoryPartita`.
+- il **controller** conosce il model e dipende dalla persistenza solo tramite l'interfaccia `RepositoryPartita`; 
+- la partita iniziale (eroe, oggetti di partenza, mostri) è definita in un solo punto, la classe `PartitaIniziale`: né la view né il controller hanno valori di partenza scritti nel codice.
 
 ## Perchè questa struttura 
 
@@ -51,7 +52,6 @@ Ogni livello conosce solo quello alla sua destra dello schema:
 ## Limiti noti
 
 - Il caricamento (`RepositoryFile.carica`) richiede un `case` per ogni nuovo tipo di oggetto.
-- La partita iniziale (vita, capienza, oggetti di partenza) è definita nel controller.
 - L'icona di ogni oggetto è scelta nella view in base al tipo.
 
 
