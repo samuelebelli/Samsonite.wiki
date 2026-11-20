@@ -17,7 +17,7 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg130662`.
 |Combattimento|Scontro a turni tra l'eroe e il mostro: esegue i turni e stabilisce l'esito|
 |RisultatoTurno (record)|Danni inflitti durante un turno di combattimento|
 |Gioco|Tiene insieme eroe, inventario e mostri disponibili; usa gli oggetti e avvia i combattimenti.|
-
+|PartitaIniziale| Definisce in un solo punto come inizia una partita: eroe, oggetti di partenza e mostri disponibili. |
 
 ## Persistenza 
 
