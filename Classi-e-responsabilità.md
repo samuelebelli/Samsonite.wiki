@@ -35,7 +35,7 @@ Tutte le classi sono nel package `it.unicam.cs.mpgc.rpg130662`.
 ## View
 |Classe|Responsabilità|
 |---|---|
-|FinestraPrincipale|Interfaccia JavaFX: Schermata iniziale, di gioco (eroe,  inventario e mostri come carte, scontro con barre della vita e registro), di vittoria e di sconfitta. Lo stile è in 'Stile.css'.|
+|FinestraPrincipale|Interfaccia JavaFX: Schermata iniziale, di gioco (eroe,  inventario e mostri come carte, scontro con barre della vita e registro), di vittoria e di sconfitta. Lo stile è in 'Stile.css'. Non costruisce oggetti del model, ma riceve i dati da  mostrare dal Controller. |
 
 ## Avvio
 
