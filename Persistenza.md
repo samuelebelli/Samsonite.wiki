@@ -27,12 +27,12 @@ ARMAMONOUSO;Spada di diamante;30
 ```
 | Riga | Campi |
 |---|---|
-| `EROE` | nome; punti vita massimi; punti vita attuali; attacco |
-| `CAPIENZA` | capienza dell'inventario |
-| `POZIONE` | nome; punti vita ripristinati |
-| `ARMA` | nome; bonus di attacco |
-| `POZIONETOTALE` | nome; 0 |
-| `ARMAMONOUSO` | nome; danno fisso |
+| EROE | nome; punti vita massimi; punti vita attuali; attacco |
+| CAPIENZA | capienza dell'inventario |
+| POZIONE | nome; punti vita ripristinati |
+| ARMA | nome; bonus di attacco |
+| POZIONETOTALE | nome; 0 |
+| ARMAMONOUSO | nome; danno fisso |
 
 Poiché `;` è il separatore, il nome dell'eroe non può contenerlo: il controllo è fatto alla creazione della partita.
 
