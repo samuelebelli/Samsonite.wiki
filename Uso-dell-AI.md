@@ -10,9 +10,9 @@ Ho usato Claude (Anthropic) tramite chat.
 | Ambito | Uso dell'AI |
 |---|---|
 | Progettazione | Discussione dell'architettura (MVC con livello di persistenza), della separazione tra model, controller e view e della struttura dei package. |
-| Codice del model | Aiuto nella stesura e revisione delle classi `Eroe`, `Oggetto`, `Pozione`, `PozioneTotale`, `Arma`, `ArmaMonouso`, `Inventario`, `Mostro`, `SchedaMostro`, `Combattimento`, `RisultatoTurno`, `Gioco`. |
-| Persistenza | Scrittura di `RepositoryPartita`, `RepositoryFile` e `StatoPartita`. |
-| Controller e view | Aiuto nella stesura e revisione di `ControllerPrincipale`, `PartitaIniziale` e `FinestraPrincipale`, comprese schermate, carte dell'inventario e dei mostri, barre della vita. |
+| Codice del model | Aiuto nella revisione delle classi `Eroe`, `Oggetto`, `Pozione`, `PozioneTotale`, `Arma`, `ArmaMonouso`, `Inventario`, `Mostro`, `SchedaMostro`, `Combattimento`, `RisultatoTurno`, `Gioco`. |
+| Persistenza | Aiuto nella revisione e controllo di bug trovati durante la stesura e problemi alla quale non riuscivo a trovare una soluzione di `RepositoryPartita`, `RepositoryFile` e `StatoPartita`. |
+| Controller e view | Aiuto nella revisione e controllo di bug trovati durante la stesura e problemi alla quale non riuscivo a trovare una soluzione di `ControllerPrincipale`, `PartitaIniziale` e `FinestraPrincipale`, comprese schermate, carte dell'inventario e dei mostri, barre della vita. |
 | Stile | Aiuto nella creazione del file `stile.css`. |
 | Configurazione | Supporto per Gradle, JDK 25 e JavaFX, e risoluzione di errori di build. |
 
